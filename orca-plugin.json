@@ -1,9 +1,8 @@
 {
   "manifestVersion": 2,
   "id": "elixir",
-  "publisher": "hongsw",
   "name": "Elixir Language",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "execution": "data",
   "description": "Syntax highlighting for Elixir, EEx and HEEx (Phoenix) files, plus starter templates for a module, a GenServer, an ExUnit test and a HEEx component.",
   "license": "MIT",
